@@ -1,3 +1,4 @@
+
 name: Gerar APK
 
 on:
@@ -30,3 +31,4 @@ jobs:
         with:
           name: Lunyx-Demo-APK
           path: app/build/outputs/apk/debug/app-debug.apk
+          
